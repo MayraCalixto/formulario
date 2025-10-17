@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+   
+    <main>
+        <!--a tag form serve para englobar tudo que for relacionado 
+        ao nosso formulário-->
+        <!--action é um atributo da tag form que vai definir para onde os dados 
+        serão enviados-->
+        <!--action: o atributo action define para 
+        onde os dados do formulário devem ser enviados-->
+        <form action="">
+             <!--fieldset é usado para agrupar
+             elementos relacionados de um formulário-->
+            <!--legend:é usada para definir uma legenda
+            para o fieldset-->
+             <fieldset>
+             <legend>Preencha os campos</legend>
+            <!--label:define um rótulo para aquele campo 
+            específico-->
+            <!--input(entrada) é a tag mais importante
+            do formulário. ela específica um campo onde
+            o úsuario vai inserir os dados.-->
+            <div>
+                 <label for="nome">Nome:</label> 
+             <input type="text" name="name" id="nome"
+             placeholder="Digite seu nome">
+            </div>
+              <!--type= o tipo do input-->
+             <!--name: o nome dado para o input-->
+             <!--id: identificação para o inpuit 
+             (identificação única)-->
+             <!--laceholder: é o texto que será exibido
+             dentro do input-->
+        <div>
+            <label for="email">Email:</label>
+             <input type="email" name="email"
+              id="email" placeholder="Digite seu email">
+    
+        </div>
+    
+        <div>
+           <!--Campo para tipo de data-->
+           <label for="datanNascimento">Data de nascimento</label>
+           <input type="date" name="data" id="data">
+
+        </div>
+
+        <!--select: selecionar uma opção, para
+        cada opção, criar um option-->
+        <label for="estados">Estado</label>
+
+        <select name="estado" id="estado">
+
+            <option value="AC">AC</option>
+            <option value="SP">SP</option>
+            <option value="RJ">RJ</option>
+            <option value="PB">PB</option>
+            <option value="SE">SE</option>
+        </select>
+
+
+          </fieldset>
+
+          <fieldset>
+
+            <input type="checkbox"
+            name="novidades" id="novidades">
+            
+            <span>Quero receber novidades e mensagens
+            sobre filmes
+            </span>
+
+          <!--required faz com que o campo
+          seja obrigatório-->
+            <div>
+              <label for="telefone">Telefone:</label>
+              <input type="tel" id="telefone" 
+              name="telefone" placeholder="21 99999-9999"
+               required pattern="[0-9]{2} [0-9]{5}-[0-9]{4}">
+               <!--2 números (dígitos) que vai de 0 até 9
+               5 números (dígitos) que vai de 0 até 9 - 
+               4 números (dígitos) que vai de 0 até 9 -
+               ex:21 99999-9999-->
+
+            </div>
+
+          <div>
+            <label for="senha">Senha:</label>
+            <input type="password" name="senha"
+            id="senha" placeholder="Digite sua senha:">
+          </div>
+
+          </fieldset>
+
+
+
+          <fieldset>
+            
+
+          </fieldset>
+        
+        </form>
+
+    </main>
+
+
+
+
+
+</body>
+</html>
